@@ -1,1 +1,2 @@
 These are my notes for Full Stack Application Development.
+Added feature-update details.
